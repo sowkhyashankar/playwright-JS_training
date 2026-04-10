@@ -1,0 +1,12 @@
+[
+    {
+      "Gender": "Female",
+      "Fname" : "testSow",
+      "Lname":"shankar",
+      "email":"testsow@gmail.com",
+      "password": "Mango@2026",
+      "cpassword":"Mango@2026",
+      "exp_result":"Your registration completed"
+    }
+      
+  ]

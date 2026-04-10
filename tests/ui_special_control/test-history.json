@@ -1,0 +1,84 @@
+{
+  "runs": [
+    {
+      "runId": "run-1775717957810",
+      "timestamp": "2026-04-09T06:59:17.810Z"
+    },
+    {
+      "runId": "run-1775722238597",
+      "timestamp": "2026-04-09T08:10:38.597Z"
+    }
+  ],
+  "tests": {
+    "[chromium] drag_drop_action.spec.js::Drag and Drop Exp 1 @smoke": [
+      {
+        "passed": true,
+        "duration": 8393,
+        "timestamp": "2026-04-09T07:00:35.530Z",
+        "runId": "run-1775717957810",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] orangehrm_add_updateuser.spec.js::OrangeHRM Update User @smoke": [
+      {
+        "passed": false,
+        "duration": 31009,
+        "timestamp": "2026-04-09T07:00:35.530Z",
+        "runId": "run-1775717957810",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chromium] orangehrm-add_deleteuser.spec.js::OrangeHRM-Deleteuser @smoke": [
+      {
+        "passed": false,
+        "duration": 31059,
+        "timestamp": "2026-04-09T07:00:35.530Z",
+        "runId": "run-1775717957810",
+        "skipped": false,
+        "retry": 0
+      }
+    ],
+    "[chrome] orangeHrm_login.spec.js::test": [
+      {
+        "passed": false,
+        "duration": 137839,
+        "timestamp": "2026-04-09T08:13:00.249Z",
+        "runId": "run-1775722238597",
+        "skipped": false,
+        "retry": 0
+      }
+    ]
+  },
+  "summaries": [
+    {
+      "runId": "run-1775717957810",
+      "timestamp": "2026-04-09T06:59:17.810Z",
+      "total": 3,
+      "passed": 1,
+      "failed": 2,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 77719,
+      "passRate": 33
+    },
+    {
+      "runId": "run-1775722238597",
+      "timestamp": "2026-04-09T08:10:38.597Z",
+      "total": 1,
+      "passed": 0,
+      "failed": 1,
+      "skipped": 0,
+      "flaky": 0,
+      "slow": 0,
+      "duration": 141651,
+      "passRate": 0
+    }
+  ],
+  "runFiles": {
+    "run-1775717957810": "./history-runs/run-1775717957810.json",
+    "run-1775722238597": "./history-runs/run-1775722238597.json"
+  }
+}

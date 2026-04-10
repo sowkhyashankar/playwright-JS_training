@@ -1,0 +1,32 @@
+[
+    {
+      
+      "name": "testss123@gmail.com", 
+      "password": "Mango@2026",
+      "exp_result":"Log out"
+    },
+    { 
+        
+        "name": "vvvv@bing.com", 
+        "password": "Muuo@2026",
+        "exp_result":"No customer account found"
+      },
+      { 
+        
+        "name": "testss123@gmail.com", 
+        "password": "dgfsdg",
+        "exp_result":"The credentials provided are incorrect"
+      },
+      { 
+        
+        "name": "nbvgg@yahoo.com", 
+        "password": "hgtt765",
+        "exp_result":"No customer account found"
+      },
+      { 
+       
+        "name": "cxvcvc@gmail.com", 
+        "password": "vxcbcv455",
+        "exp_result":"No customer account found"
+      }
+  ]

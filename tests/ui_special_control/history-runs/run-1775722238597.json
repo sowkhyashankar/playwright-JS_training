@@ -1,0 +1,68 @@
+{
+  "runId": "run-1775722238597",
+  "timestamp": "2026-04-09T08:10:38.597Z",
+  "tests": {
+    "[chrome] orangeHrm_login.spec.js::test": {
+      "testId": "[chrome] orangeHrm_login.spec.js::test",
+      "title": "test",
+      "file": "orangeHrm_login.spec.js",
+      "status": "failed",
+      "duration": 137839,
+      "retry": 0,
+      "error": "Error: locator.fill: Target page, context or browser has been closed\n    at C:\\Playwright_JS_training\\tests\\ui_special_control\\orangeHrm_login.spec.js:9:57",
+      "steps": [
+        {
+          "title": "Launch browser",
+          "duration": 314,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create context",
+          "duration": 28,
+          "category": "pw:api"
+        },
+        {
+          "title": "Create page",
+          "duration": 273,
+          "category": "pw:api"
+        },
+        {
+          "title": "Navigate to \"/web/index.php/auth/login\"",
+          "duration": 2733,
+          "category": "pw:api"
+        },
+        {
+          "title": "Fill \"Admin\" getByRole('textbox', { name: 'Username' })",
+          "duration": 904,
+          "category": "pw:api"
+        },
+        {
+          "title": "Pause",
+          "duration": 133884,
+          "category": "pw:api",
+          "isSlowest": true
+        },
+        {
+          "title": "Fill \"admin123\" getByRole('textbox', { name: 'Password' })",
+          "duration": 1,
+          "category": "pw:api"
+        },
+        {
+          "title": "Close context",
+          "duration": 17,
+          "category": "pw:api"
+        }
+      ],
+      "attachments": {
+        "screenshots": [],
+        "videos": [
+          "C:\\Playwright_JS_training\\test-results\\orangeHrm_login-test-chrome\\video.webm"
+        ],
+        "traces": [
+          "./traces/[chrome] orangeHrm_login.spec.js____test-trace-0.zip"
+        ],
+        "custom": []
+      }
+    }
+  }
+}
